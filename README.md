@@ -4,14 +4,6 @@
 
 ## Project Structure
 
-```text
-employee-management-system/
-│
-├── employee_management.py    # Main Python script containing OOP classes & CLI menu
-├── output.png                # Screenshot of the program output (placeholder)
-└── README.md                 # Project documentation
-```
-
 ## Features
 
 * **Create Records:** Easily add new entries for `Person`, `Employee`, and `Manager` via an interactive command-line menu.
@@ -41,6 +33,14 @@ employee-management-system/
    python employee_management.py
    ```
 4. **Interact with the Menu:** Follow the on-screen prompts (choices `1` to `5`) to create and display records.
+
+```text
+employee-management-system/
+│
+├── employee_management.py    # Main Python script containing OOP classes & CLI menu
+├── output.png                # Screenshot of the program output (placeholder)
+└── README.md                 # Project documentation
+```
 
 ## Output Image
 
